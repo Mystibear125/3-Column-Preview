@@ -1,0 +1,109 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-family: Lexend Deca, Big Shoulders;
+}
+*::before, *::after{
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    place-items: center;
+    background-color: hsl(0, 0%, 95%);
+}
+.grid{
+    display: grid;
+    padding: 10rem 5rem;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    justify-content: center;
+}
+.grid div{
+    padding: 2rem;
+}
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 10px;
+}
+.sedans button{
+    color: hsl(31, 77%, 52%);
+}
+.suvs button{
+    color: hsl(184, 100%, 22%);
+}
+.luxury button{
+    color: hsl(179, 100%, 13%);
+}
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+}
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 0px;
+}
+h2{
+    font-weight: 700;
+    color: hsl(0, 0%, 95%);
+    font-size: 2rem;
+    padding: 1rem 0 2rem 0;
+}
+p{
+    color: hsla(0, 0%, 100%, 0.75);
+    font-weight: 400;
+    font-size: 0.9rem;
+    padding-bottom: 5rem;
+    line-height: 1.5rem;
+}
+button{
+    padding: 0.7rem 1.6rem;
+    border-radius: 25px;
+    background-color: hsl(0, 0%, 95%);
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+button:hover{
+    border: 2px solid hsl(0, 0%, 95%);
+    color: white;
+    padding: 0.55rem 1.45rem;
+}
+.sedans button:hover{
+    background-color: hsl(31, 77%, 52%);
+}
+.suvs button:hover{
+    background-color: hsl(184, 100%, 22%);
+}
+.luxury button:hover{
+    background-color: hsl(179, 100%, 13%);
+}
+@media (max-width: 644px){
+    .sedans{
+        border-top-right-radius: 10px;
+        border-bottom-left-radius: 0px;
+    }
+    .luxury{
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 10px;
+    }
+}
+@media (min-width: 645px) and (max-width: 884px){
+    button{
+        padding: 0.7rem 1.5rem;
+    }
+    .grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .sedans{
+        border-top-right-radius: 0;
+    }
+    .luxury{
+        border-bottom-left-radius: 0;
+    }
+}
